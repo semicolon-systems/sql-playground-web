@@ -1,0 +1,27 @@
+name = "sql-playground-web"
+main = "src/index.tsx"
+compatibility_date = "2025-12-09"
+compatibility_flags = ["nodejs_compat"]
+
+# Environment variables for Cloudflare Pages deployment
+[env.production]
+name = "sql-playground-web"
+routes = [
+  { pattern = "sql-playground.pages.dev", zone_name = "pages.dev" }
+]
+
+[build]
+command = "npm install && npm run build"
+cwd = "/Users/dj/sql-playground/sql-playground-web"
+watch_paths = ["src/**", "public/**"]
+root_dir = "dist"
+
+[env.production.vars]
+VITE_API_URL = "https://sql-playground-api.railway.app"
+VITE_ENVIRONMENT = "production"
+VITE_LOG_LEVEL = "warn"
+
+[env.staging.vars]
+VITE_API_URL = "https://staging-sql-playground-api.railway.app"
+VITE_ENVIRONMENT = "staging"
+VITE_LOG_LEVEL = "info"
