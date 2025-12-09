@@ -1,0 +1,45 @@
+{
+  "name": "@sql-playground/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "e2e": "playwright test",
+    "lint": "eslint src --max-warnings=0",
+    "format": "prettier --write src"
+  },
+  "dependencies": {
+    "@sql-playground/sdk": "^0.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-flow-renderer": "^10.3.17",
+    "monaco-editor": "^0.44.0",
+    "@monaco-editor/react": "^4.5.0",
+    "zustand": "^4.4.2",
+    "clsx": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.2.1",
+    "@tailwindcss/forms": "^0.5.6",
+    "tailwindcss": "^3.3.6",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.16",
+    "vite": "^5.0.0",
+    "typescript": "^5.3.2",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "prettier": "^3.1.0",
+    "vitest": "^1.0.0",
+    "@playwright/test": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
